@@ -1,9 +1,7 @@
 import {Octokit as Core} from '@octokit/core'
 import {paginateRest} from '@octokit/plugin-paginate-rest'
 import {legacyRestEndpointMethods} from '@octokit/plugin-rest-endpoint-methods'
-// import { OctokitOptions } from "@octokit/core/dist-types/types";
 import ProxyAgent from 'proxy-agent'
-// export {RestEndpointMethodTypes} from '@octokit/plugin-rest-endpoint-methods'
 
 const DEFAULTS = {
   baseUrl: getApiBaseUrl()

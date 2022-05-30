@@ -10,20 +10,9 @@ inputs:
     description: 'Default to {{ github.token }}. This is the default GitHub token available to actions and is used to run Codeball and to post the result. The default token permissions (https://docs.github.com/en/actions/learn-github-actions/workflow-syntax-for-github-actions#permissions) work fine.'
     default: '${{ github.token }}'
     required: false
-  codeball-job-id:
-    description: 'The ID of the Codeball Job created by the Baller Action'
-    required: true
-  do-label:
-    description: 'If "true", the action will label Pull Request if Codeball AI approves the contribution'
-    default: "true"
-    required: false
-  label-name:
-    description: 'Label value to be set.'
-    default: 'codeball:approved'
-    required: false
-  do-approve:
-    description: 'If "true", the action will submit an approving Pull Request review if Codeball AI approves the contribution'
-    default: "true"
+  message:
+    description: 'The message to send in the code review comment.'
+    default: "Codeball: LGTM! :+1:"
     required: false
 
 runs:
